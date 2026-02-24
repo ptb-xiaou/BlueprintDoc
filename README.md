@@ -7,9 +7,11 @@
 [![Fab](https://img.shields.io/badge/Fab-Blueprint%20Doc-blue)](https://www.fab.com)
 [![UE5](https://img.shields.io/badge/Unreal%20Engine-5.2%2B-orange)](https://www.unrealengine.com)
 
+English | [简体中文](README_CN.md)
+
 ## Features
 
-### 🎯 Core Features
+### ▶ Core Features
 - **Comment Box Grouping** - Automatically groups logic by Comment Boxes
 - **Node Comments** - Preserves inline node comments in exports
 - **Multiple Export Formats** - Text, JSON, Markdown, HTML, Mermaid flowcharts
@@ -17,7 +19,7 @@
 - **Batch Export** - Export multiple Blueprints at once
 - **Bilingual Support** - Full English and Chinese interface
 
-### 📄 Export Formats
+### ▶ Export Formats
 
 | Format | Description |
 |--------|-------------|
@@ -28,7 +30,7 @@
 | **Mermaid** | Flowchart visualization |
 | **Clipboard** | AI-optimized format |
 
-### 📦 Exported Content
+### ▶ Exported Content
 - Execution flow with branching (Branch, Sequence, ForEach)
 - Variables (name, type, default value, category)
 - Custom functions (parameters, return type)
@@ -45,20 +47,20 @@
 
 ## Usage
 
-### Right-Click Export
+### ▶ Right-Click Export
 1. In Content Browser, right-click on a Blueprint asset
 2. Select **Export Blueprint Documentation**
 3. Choose your export format
 
-### Toolbar Button
+### ▶ Toolbar Button
 1. Open a Blueprint in the Blueprint Editor
 2. Click the **BlueprintDoc** button in the toolbar
 3. Select export options
 
-### Keyboard Shortcut
+### ▶ Keyboard Shortcut
 - **Ctrl+Shift+E** - Quick export to clipboard
 
-### Batch Export
+### ▶ Batch Export
 1. Select multiple Blueprints in Content Browser
 2. Right-click → **Batch Export Documentation**
 3. Choose output folder and format
@@ -73,7 +75,7 @@ Open **Project Settings → Plugins → BlueprintDoc** to configure:
 
 ## Output Examples
 
-### Markdown Output
+### ▶ Markdown Output
 ```markdown
 # BP_PlayerCharacter
 
@@ -82,7 +84,7 @@ Open **Project Settings → Plugins → BlueprintDoc** to configure:
 
 ## Event Graph
 
-### 🏷️ Initialization
+### ▶ Initialization
 #### Event BeginPlay
 1. → **Set Timer by Function Name**
    - FunctionName: `"UpdateHUD"`
@@ -91,7 +93,7 @@ Open **Project Settings → Plugins → BlueprintDoc** to configure:
    - → **Add to Viewport**
 ```
 
-### Mermaid Flowchart
+### ▶ Mermaid Flowchart
 ```mermaid
 graph TD
     subgraph Initialization
@@ -120,4 +122,4 @@ See LICENSE file for details.
 
 ---
 
-**Made with ❤️ by [Meowkit](https://www.fab.com/sellers/Meowkit)**
+**Made with ❤ by [Meowkit](https://www.fab.com/sellers/Meowkit)**
